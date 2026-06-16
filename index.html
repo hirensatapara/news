@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message Gujarat</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#0f766e;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.search input{
+    padding:10px;
+    width:250px;
+}
+
+nav{
+    background:#0b4f4a;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+}
+
+.breaking{
+    background:#dc2626;
+    padding:10px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.main{
+    display:flex;
+    gap:20px;
+}
+
+.news{
+    flex:2;
+}
+
+.news-card{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+}
+
+.news-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.news-card h2{
+    margin-top:15px;
+}
+
+.sidebar{
+    flex:1;
+}
+
+.weather,
+.trending{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.trending li{
+    margin:10px 0;
+}
+
+footer{
+    margin-top:30px;
+    text-align:center;
+    background:#0f766e;
+    padding:15px;
+}
+.breaking-text{
+    display:inline-block;
+    white-space:nowrap;
+    animation: scrollNews 15s linear infinite;
+}
+
+@keyframes scrollNews{
+    from{
+        transform:translateX(100%);
+    }
+    to{
+        transform:translateX(-100%);
+    }
+}
+.news-card{
+    transition:0.4s;
+}
+
+.news-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(0,255,200,0.5);
+}
+.logo{
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 5px #00ffcc;
+    }
+    to{
+        text-shadow:0 0 20px #00ffcc;
+    }
+}
+body{
+    animation:fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+.weather{
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+}
+.logo-upload,
+.news-form{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.logo-preview{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:2px solid #0f766e;
+    object-fit:cover;
+    margin-top:10px;
+}
+.logo-upload,
+.news-form{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.logo-preview{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:2px solid #0f766e;
+    object-fit:cover;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+<div class="breaking">
+  <div class="breaking-text">
+    🔴 BREAKING : ગુજરાતમાં નવા વિકાસ પ્રોજેક્ટની જાહેરાત
+  </div>
+</div>
+<header>
+    <div class="logo">Message Gujarat</div>
+
+    <div class="search">
+        <input type="text" placeholder="સમાચાર શોધો...">
+    </div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">હોમ</a></li>
+<li><a href="#">રાજ્ય</a></li>
+<li><a href="#">દેશ</a></li>
+<li><a href="#">વિશ્વ</a></li>
+<li><a href="#">રમતગમત</a></li>
+<li><a href="#">ટેકનોલોજી</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<div class="breaking">
+🔴 BREAKING : ગુજરાતમાં નવા વિકાસ પ્રોજેક્ટની જાહેરાત
+</div>
+
+<div class="main">
+
+<div class="news">
+
+<div class="news-card">
+<img src="https://picsum.photos/800/400" alt="news">
+
+<h2>
+ગુજરાત વિધાનસભામાં ઐતિહાસિક બજેટ રજૂ
+</h2>
+
+<p>
+ખેડૂતો, યુવાનો અને મહિલાઓ માટે ખાસ યોજનાઓ જાહેર કરવામાં આવી.
+</p>
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<div class="weather">
+<h2>🌤 હવામાન</h2>
+<h1>38°C</h1>
+<p>Rajkot, Gujarat</p>
+</div>
+
+<div class="trending">
+<h2>📈 ટ્રેન્ડિંગ સમાચાર</h2>
+<ul>
+<li>ગુજરાતમાં વરસાદની આગાહી</li>
+<li>GPSC ભરતી 2026</li>
+<li>સુરત ડાયમંડ બોર્સ સમાચાર</li>
+<li>નવી સરકારી યોજના</li>
+<li>રન ઉત્સવ 2027</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Message Gujarat | All Rights Reserved
+</footer>
+<div class="news-form">
+    <h2>સમાચાર ઉમેરો</h2>
+    <br>
+
+    <input type="text" id="title" placeholder="સમાચાર શીર્ષક"
+    style="width:100%;padding:10px;margin-bottom:10px;">
+
+    <textarea id="description"
+    placeholder="સમાચાર વિગત"
+    style="width:100%;height:100px;padding:10px;"></textarea>
+
+    <br><br>
+
+    <button onclick="addNews()"
+    style="padding:10px 20px;background:#0f766e;color:white;border:none;">
+        Publish News
+    </button>
+</div>
+
+<div class="logo-upload">
+    <h2>Logo Upload</h2>
+    <br>
+
+    <input type="file" id="logoInput" accept="image/*">
+
+    <br><br>
+
+    <img id="logoPreview"
+    class="logo-preview"
+    src="https://via.placeholder.com/120"
+    alt="Logo Preview">
+</div>
+</body>
+</html>
